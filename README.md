@@ -48,3 +48,11 @@ Each notebook is the single source of code for its experiment. Earlier package, 
 The pricing notebook is **synthetic evidence of a mechanism**, not a verification of live RLHF deployment or a 35% observed margin loss. It uses a transparent four-recommendation preference model, not a fine-tuned LLM. The instrument identifies a simulated complier effect, and the threshold design identifies a local effect.
 
 The uplift notebook retains a negative/uncertain comparison: at a predeclared 30% contact budget, its simple T-learner did not beat response-propensity targeting in the held-out sample (paired 95% bootstrap interval includes zero). The public randomized data support a methodological demonstration, not a claim that uplift always wins or an observed profit improvement.
+
+
+## Payment recovery architecture case study
+
+- **[Multi-rail payment recovery design](case-studies/payment-recovery/README.md):** a buyer-facing, design-only case study for payment recovery across cards, UK Direct Debit, Pay by Bank, and human-assisted operations.
+- The accompanying [architecture and controls](case-studies/payment-recovery/architecture.md) document the event/state model, causal evaluation requirements, customer and ledger safeguards, and rollout gates.
+
+The payment case study is a reference design. Its draft visual metrics are explicitly marked unverified because their source notebook and data were not supplied; they are not presented as measured results.
